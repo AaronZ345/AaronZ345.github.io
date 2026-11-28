@@ -143,7 +143,9 @@ function App() {
                 .
               </p>
               <p>
-                {profile.summary} I have published <strong>10+</strong> {profile.publicationSummarySuffix}
+                {profile.summary.split(/(Speech|Spatial Audio|Singing Voice)/).map((part, index) =>
+                  profile.focus.includes(part) ? <strong key={index}>{part}</strong> : part
+                )} I have published <strong>10+</strong> {profile.publicationSummarySuffix}
               </p>
             </div>
           </section>
@@ -299,7 +301,6 @@ function SidebarProfile() {
       <div className="sidebar-identity">
         <h1>{profile.name}</h1>
         <p>{profile.nativeName}</p>
-        <span>{profile.role} at {profile.organization}</span>
       </div>
       <div className="sidebar-meta">
         <span>
