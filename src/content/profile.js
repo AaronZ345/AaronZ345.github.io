@@ -10,7 +10,7 @@ export const profile = {
   collaboration:
     "If you are seeking any form of academic cooperation, please feel free to email me at",
   summary:
-    "My research interests primarily focus on Multi-Modal Generative AI, specifically in Speech, Spatial Audio, Singing Voice, and Music.",
+    "My research interests primarily focus on Multi-Modal Generative AI, specifically in Speech, Spatial Audio, and Singing Voice.",
   publicationSummarySuffix:
     "first-author papers at top international AI conferences, such as NeurIPS, ICML, and ACL.",
   links: [
