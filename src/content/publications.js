@@ -38,6 +38,22 @@ export const publications = [
     featured: true
   },
   {
+    title: "Improving TTS Pause Timing through Alignment-Guided Post-Training",
+    venue: "AAAI 2027",
+    year: "2027",
+    group: "Speech",
+    authors: "Changhao Pan, Zhuan Zhou, Ruiqi Li, Yu Zhang, et al.",
+    links: []
+  },
+  {
+    title: "AudioWeaver: Closed-Loop Planning and Verification for User-Directed Audio Editing",
+    venue: "AAAI 2027",
+    year: "2027",
+    group: "Speech",
+    authors: "Xueyi Pu, Changhao Pan, Yifu Chen, Ke Lei, Jiayang Xu, Ruiqi Li, Yu Zhang, et al.",
+    links: []
+  },
+  {
     title: "Conan: A Chunkwise Online Network for Zero-Shot Adaptive Voice Conversion",
     venue: "ASRU 2025",
     year: "2025",
@@ -229,8 +245,8 @@ export const publications = [
   },
   {
     title: "Spatial-Omni: Spatial Audio Understanding Integration in Multimodal LLMs via FOA Encoding",
-    venue: "Preprint",
-    year: "2026",
+    venue: "AAAI 2027",
+    year: "2027",
     group: "Spatial Audio",
     authors: "Zhiyuan Zhu, Yixuan Chen, Yiwen Shao, Wenxiang Guo, Changhao Pan, Yu Zhang, et al.",
     links: [
