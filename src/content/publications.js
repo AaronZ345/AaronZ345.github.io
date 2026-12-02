@@ -38,22 +38,6 @@ export const publications = [
     featured: true
   },
   {
-    title: "Improving TTS Pause Timing through Alignment-Guided Post-Training",
-    venue: "AAAI 2027",
-    year: "2027",
-    group: "Speech",
-    authors: "Changhao Pan, Zhuan Zhou, Ruiqi Li, Yu Zhang, et al.",
-    links: []
-  },
-  {
-    title: "AudioWeaver: Closed-Loop Planning and Verification for User-Directed Audio Editing",
-    venue: "AAAI 2027",
-    year: "2027",
-    group: "Speech",
-    authors: "Xueyi Pu, Changhao Pan, Yifu Chen, Ke Lei, Jiayang Xu, Ruiqi Li, Yu Zhang, et al.",
-    links: []
-  },
-  {
     title: "Conan: A Chunkwise Online Network for Zero-Shot Adaptive Voice Conversion",
     venue: "ASRU 2025",
     year: "2025",
@@ -78,6 +62,14 @@ export const publications = [
     ]
   },
   {
+    title: "Improving TTS Pause Timing through Alignment-Guided Post-Training",
+    venue: "AAAI 2027",
+    year: "2027",
+    group: "Speech",
+    authors: "Changhao Pan, Zhuan Zhou, Ruiqi Li, Yu Zhang, et al.",
+    links: []
+  },
+  {
     title: "Audio Editing in the Era of Foundation Models: A Survey",
     venue: "AACL-IJCNLP 2026",
     year: "2026",
@@ -87,6 +79,14 @@ export const publications = [
       { label: "Paper", href: "https://arxiv.org/abs/2606.23139" },
       { label: "Project", href: "https://github.com/MM-Speech/AudioEditSurvey" }
     ]
+  },
+  {
+    title: "AudioWeaver: Closed-Loop Planning and Verification for User-Directed Audio Editing",
+    venue: "AAAI 2027",
+    year: "2027",
+    group: "Speech",
+    authors: "Xueyi Pu, Changhao Pan, Yifu Chen, Ke Lei, Jiayang Xu, Ruiqi Li, Yu Zhang, et al.",
+    links: []
   },
   {
     title: "X\u00B3-OPD: Distilling Reasoning into Large Audio-Language Models via On-Policy Alignment",
