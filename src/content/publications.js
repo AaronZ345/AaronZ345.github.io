@@ -197,17 +197,6 @@ export const publications = [
     ]
   },
   {
-    title: "A Multimodal Evaluation Framework for Spatial Audio Playback Systems: From Localization to Listener Preference",
-    venue: "ACM-MM 2025",
-    year: "2025",
-    group: "Spatial Audio",
-    authors: "Changhao Pan*, Wenxiang Guo*, Yu Zhang*, et al.",
-    links: [
-      { label: "Paper", href: "https://dl.acm.org/doi/10.1145/3746027.3755571" },
-      { label: "Demo", href: "https://david-pigeon.github.io/mesa-demo/" }
-    ]
-  },
-  {
     title: "SwanWeave: One-Stage Multi-Task Instruction-Guided 3D Spatial Audio Editing",
     venue: "EMNLP 2026",
     year: "2026",
@@ -217,6 +206,17 @@ export const publications = [
       { label: "Paper", href: "https://arxiv.org/abs/2609.04975" },
       { label: "Demo", href: "https://swanaigc.github.io/#swanweave" },
       { label: "Code", href: "https://github.com/MM-Speech/SwanWeave" }
+    ]
+  },
+  {
+    title: "A Multimodal Evaluation Framework for Spatial Audio Playback Systems: From Localization to Listener Preference",
+    venue: "ACM-MM 2025",
+    year: "2025",
+    group: "Spatial Audio",
+    authors: "Changhao Pan*, Wenxiang Guo*, Yu Zhang*, et al.",
+    links: [
+      { label: "Paper", href: "https://dl.acm.org/doi/10.1145/3746027.3755571" },
+      { label: "Demo", href: "https://david-pigeon.github.io/mesa-demo/" }
     ]
   },
   {
