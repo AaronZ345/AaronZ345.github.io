@@ -159,7 +159,7 @@ export const publications = [
     year: "2026",
     group: "Spatial Audio",
     image: "/images/swansphere.png",
-    authors: "Ke Lei*, Yu Zhang*†, Changhao Pan*, et al.",
+    authors: "Ke Lei*, Yu Zhang*‡, Changhao Pan*, et al.",
     summary:
       "A causal autoregressive diffusion transformer architecture that enables streaming high-quality spatial audio generation.",
     links: [
@@ -176,7 +176,7 @@ export const publications = [
     venue: "Preprint",
     year: "2026",
     group: "Spatial Audio",
-    authors: "Kam Man Wu*, Yu Zhang*†, Pengjun Fang, et al.",
+    authors: "Kam Man Wu*, Yu Zhang*‡, Pengjun Fang, et al.",
     summary:
       "AMBIT unifies FOA spatial audio generation and editing with executable scene plans, a shared Transfusion backbone, and on-policy self-distillation.",
     links: [
@@ -190,7 +190,7 @@ export const publications = [
     venue: "IJCNLP-AACL 2025",
     year: "2025",
     group: "Spatial Audio",
-    authors: "Zhiyuan Zhu*, Yu Zhang*†, Wenxiang Guo*, et al.",
+    authors: "Zhiyuan Zhu*, Yu Zhang*‡, Wenxiang Guo*, et al.",
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2508.10924" },
       { label: "Code", href: "https://github.com/dieKarotte/ASAudio" }
@@ -201,7 +201,7 @@ export const publications = [
     venue: "EMNLP 2026",
     year: "2026",
     group: "Spatial Audio",
-    authors: "Ke Lei*, Chenyuhao Wen*, Yu Zhang*†, et al.",
+    authors: "Ke Lei*, Chenyuhao Wen*, Yu Zhang*‡, et al.",
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2609.04975" },
       { label: "Demo", href: "https://swanaigc.github.io/#swanweave" },
@@ -213,7 +213,7 @@ export const publications = [
     venue: "ACM-MM 2025",
     year: "2025",
     group: "Spatial Audio",
-    authors: "Changhao Pan*, Wenxiang Guo*, Yu Zhang*†, et al.",
+    authors: "Changhao Pan*, Wenxiang Guo*, Yu Zhang*‡, et al.",
     links: [
       { label: "Paper", href: "https://dl.acm.org/doi/10.1145/3746027.3755571" },
       { label: "Demo", href: "https://david-pigeon.github.io/mesa-demo/" }
@@ -224,7 +224,7 @@ export const publications = [
     venue: "NeurIPS 2025",
     year: "2025",
     group: "Spatial Audio",
-    authors: "Wenxiang Guo*, Changhao Pan*, Zhiyuan Zhu*, Xintong Hu*, Yu Zhang*†, et al.",
+    authors: "Wenxiang Guo*, Changhao Pan*, Zhiyuan Zhu*, Xintong Hu*, Yu Zhang*‡, et al.",
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2510.10396" },
       { label: "Demo", href: "https://mrsaudio.github.io/" },
@@ -347,7 +347,7 @@ export const publications = [
     venue: "ACL 2025",
     year: "2025",
     group: "Singing Voice",
-    authors: "Wenxiang Guo*, Yu Zhang*†, Changhao Pan*, et al.",
+    authors: "Wenxiang Guo*, Yu Zhang*‡, Changhao Pan*, et al.",
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2507.06670" },
       { label: "Demo", href: "https://demo-stars.github.io/" },

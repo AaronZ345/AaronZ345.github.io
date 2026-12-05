@@ -165,7 +165,7 @@ function App() {
           </section>
 
           <section className="section" id="publications">
-            <SectionTitle title="Publications" note="* denotes co-first authors; † denotes project lead." />
+            <SectionTitle title="Publications" note="* denotes co-first authors; ‡ denotes project lead." />
             {publicationGroups.map((group) => (
               <PublicationGroup
                 key={group}
