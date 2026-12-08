@@ -13,8 +13,8 @@ export const news = [
   },
   {
     date: "2026.06",
-    icon: "rankedThird",
-    text: "We release SwanVoice, Hugging Face's #3 Paper of the Day!",
+    icon: "release",
+    text: "We release SwanVoice, Hugging Face's #4 Paper of the Day!",
     href: "https://huggingface.co/papers/2605.30993"
   },
   { date: "2026.05", icon: "accepted", text: "SwanSphere is accepted by ICML 2026!", href: "https://arxiv.org/abs/2605.30940" },
