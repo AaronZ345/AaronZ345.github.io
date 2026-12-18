@@ -1,5 +1,11 @@
 export const news = [
   {
+    date: "2026.12",
+    icon: "accepted",
+    text: "SwanTale is accepted by ICLR 2027!",
+    href: "https://arxiv.org/abs/2608.02023"
+  },
+  {
     date: "2026.08",
     icon: "accepted",
     text: "SwanWeave is accepted by EMNLP 2026!",
