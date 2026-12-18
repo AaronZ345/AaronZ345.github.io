@@ -1,8 +1,8 @@
 export const publications = [
   {
     title: "SwanTale: Unified Multi-Speaker Speech and Audio Generation for Instruct and Zero-Shot Tasks",
-    venue: "Technical Report",
-    year: "2026",
+    venue: "ICLR 2027",
+    year: "2027",
     group: "Speech",
     image: "/images/swantale.png",
     authors: "Yu Zhang, Ruiqi Li, Changhao Pan, et al.",
@@ -253,6 +253,14 @@ export const publications = [
       { label: "Paper", href: "https://arxiv.org/abs/2606.10738" },
       { label: "Code", href: "https://github.com/dieKarotte/Spatial-Omni" }
     ]
+  },
+  {
+    title: "ISAudio: Interactive Spatial Audio Generation for World Models",
+    venue: "ICLR 2027",
+    year: "2027",
+    group: "Spatial Audio",
+    authors: "Wenxiang Guo, Zhiyuan Zhu, Changhao Pan, Chenyuhao Wen, Xize Cheng, Ziyue Jiang, Yu Zhang, et al.",
+    links: []
   },
   {
     title: "GTSinger: A Global Multi-Technique Singing Corpus with Realistic Music Scores for All Singing Tasks",
