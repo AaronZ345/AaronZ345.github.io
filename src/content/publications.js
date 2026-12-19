@@ -268,7 +268,6 @@ export const publications = [
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2606.10738" },
       { label: "Dataset", href: "https://huggingface.co/datasets/dieKarotte/SO-Dataset" },
-      { label: "Benchmark", href: "https://huggingface.co/datasets/dieKarotte/SO-Bench" },
       { label: "Code", href: "https://github.com/dieKarotte/Spatial-Omni" }
     ]
   },
