@@ -70,6 +70,19 @@ export const publications = [
     links: []
   },
   {
+    title: "Can Text-LLMs Directly Read and Write Audio? A Cross-Domain Auditory Check-up for Frontier Models",
+    venue: "Preprint",
+    year: "2026",
+    group: "Speech",
+    authors: "Changhao Pan, Xueyi Pu, Yifu Chen, Ruiqi Li, Yu Zhang, et al.",
+    links: [
+      { label: "Paper", href: "https://arxiv.org/abs/2612.22854" },
+      { label: "Demo", href: "https://david-pigeon.github.io/audiogram_proj_page/" },
+      { label: "Dataset", href: "https://huggingface.co/datasets/DavidPigeon/AudioGram" },
+      { label: "Code", href: "https://github.com/MM-Speech/AudioGram" }
+    ]
+  },
+  {
     title: "Audio Editing in the Era of Foundation Models: A Survey",
     venue: "AACL-IJCNLP 2026",
     year: "2026",
@@ -77,6 +90,7 @@ export const publications = [
     authors: "Changhao Pan, Yifei Fan, Fan Zhuo, Yifu Chen, Wenxiang Guo, Yu Zhang, et al.",
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2606.23139" },
+      { label: "Demo", href: "https://david-pigeon.github.io/audioeditsurvey_project/" },
       { label: "Project", href: "https://github.com/MM-Speech/AudioEditSurvey" }
     ]
   },
@@ -107,6 +121,7 @@ export const publications = [
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2605.28618" },
       { label: "Demo", href: "https://swanaigc.github.io/#bench" },
+      { label: "Dataset", href: "https://github.com/MM-Speech/SwanBench-Speech/tree/main/test_dataset" },
       { label: "Code", href: "https://github.com/MM-Speech/SwanBench-Speech" }
     ]
   },
@@ -240,6 +255,7 @@ export const publications = [
     authors: "Zhiyuan Zhu, Han Wang, Wenxiang Guo, Yu Zhang, et al.",
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2608.25404" },
+      { label: "Demo", href: "https://csavocoder.github.io/" },
       { label: "Code", href: "https://github.com/MM-Speech/CSAVocoder" }
     ]
   },
@@ -251,6 +267,8 @@ export const publications = [
     authors: "Zhiyuan Zhu, Yixuan Chen, Yiwen Shao, Wenxiang Guo, Changhao Pan, Yu Zhang, et al.",
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2606.10738" },
+      { label: "Dataset", href: "https://huggingface.co/datasets/dieKarotte/SO-Dataset" },
+      { label: "Benchmark", href: "https://huggingface.co/datasets/dieKarotte/SO-Bench" },
       { label: "Code", href: "https://github.com/dieKarotte/Spatial-Omni" }
     ]
   },
@@ -260,7 +278,11 @@ export const publications = [
     year: "2027",
     group: "Spatial Audio",
     authors: "Wenxiang Guo, Zhiyuan Zhu, Changhao Pan, Chenyuhao Wen, Xize Cheng, Ziyue Jiang, Yu Zhang, et al.",
-    links: []
+    links: [
+      { label: "Paper", href: "https://openreview.net/forum?id=OnOhYDyZBr" },
+      { label: "Demo", href: "https://isaudio.github.io/" },
+      { label: "Code", href: "https://github.com/isaudio/isaudio_code" }
+    ]
   },
   {
     title: "GTSinger: A Global Multi-Technique Singing Corpus with Realistic Music Scores for All Singing Tasks",
@@ -416,7 +438,8 @@ export const publications = [
     authors: "Ying Guo, Qijun Gan, Yifu Zhang, Jinlai Liu, Yifei Hu, Pan Xie, Dongjun Qian, Yu Zhang, et al.",
     links: [
       { label: "Paper", href: "https://arxiv.org/abs/2602.08682" },
-      { label: "Demo", href: "https://foundationvision.github.io/Alive/" }
+      { label: "Demo", href: "https://foundationvision.github.io/Alive/" },
+      { label: "Project", href: "https://github.com/FoundationVision/Alive" }
     ]
   }
 ];
